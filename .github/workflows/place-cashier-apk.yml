@@ -1,0 +1,23 @@
+name: place-cashier-apk
+on:
+  push:
+    paths:
+      - .github/workflows/place-cashier-apk.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  place:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch the APK from the release asset and commit it
+        run: |
+          set -e
+          curl -sSL -o ghaza-cashier.apk https://github.com/mahm9udm9hamed/mahm9udm9hamed.github.io/releases/download/v5.39/ghaza-cashier.apk
+          test "$(stat -c%s ghaza-cashier.apk)" = "7481306"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add ghaza-cashier.apk
+          git commit -m "Update ghaza-cashier.apk to 5.39"
+          git push
