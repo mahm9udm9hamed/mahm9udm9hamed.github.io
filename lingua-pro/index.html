@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>LINGUA PRO — تعلم الإنجليزية من الصفر إلى الطلاقة</title>
+<meta name="description" content="منصة عربية فاخرة لتعلم الإنجليزية من الصفر إلى الطلاقة، خطوة بخطوة">
+<style>
+:root{--navy:#0a1230;--navy2:#141d4d;--indigo:#2a2f7a;--gold:#d4af37;--gold2:#f0d27a;--bg:#f7f4ec;--card:#fff;--text:#141a33;--muted:#6b7194;--line:#e7e1d2;--ok:#1d9e6c;--bad:#d64545;--radius:18px;--shadow:0 10px 30px rgba(10,18,48,.10)}
+[data-theme=dark]{--bg:#070c24;--card:#111838;--text:#f4f1e6;--muted:#a7add0;--line:#26305f;--shadow:0 10px 30px rgba(0,0,0,.45)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:"Segoe UI",Tahoma,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.7}
+.en{direction:ltr;unicode-bidi:isolate;font-family:Georgia,"Times New Roman",serif}
+header{position:sticky;top:0;z-index:50;background:linear-gradient(120deg,var(--navy),var(--navy2) 60%,var(--indigo));color:#fff;box-shadow:0 4px 20px rgba(0,0,0,.25)}
+.hwrap{max-width:1100px;margin:auto;padding:10px 16px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;cursor:pointer}
+.cap{width:44px;height:44px;border:2px solid var(--gold);border-radius:12px;display:grid;place-items:center;font-size:24px;background:rgba(212,175,55,.12)}
+.logo b{color:var(--gold2);letter-spacing:2px;font-size:20px}
+.logo small{display:block;color:#cfd4f5;font-size:11px;letter-spacing:.5px}
+nav{display:flex;gap:4px;flex-wrap:wrap;margin-inline-start:auto}
+nav button{background:none;border:0;color:#e8eafb;padding:8px 10px;border-radius:10px;cursor:pointer;font:inherit;font-size:14px}
+nav button:hover,nav button.on{background:rgba(212,175,55,.18);color:var(--gold2)}
+main{max-width:1100px;margin:auto;padding:18px 16px 90px}
+.hero{background:radial-gradient(600px 300px at 85% -10%,rgba(212,175,55,.35),transparent),linear-gradient(130deg,var(--navy),var(--navy2) 55%,var(--indigo));color:#fff;border-radius:26px;padding:34px 26px;text-align:center;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.hero .bigcap{font-size:64px;line-height:1}
+.hero h1{margin:6px 0 2px;color:var(--gold2);letter-spacing:4px;font-size:clamp(30px,6vw,48px)}
+.hero .slogan{color:#e8eafb;font-size:clamp(15px,3vw,20px)}
+.hero .ar{font-size:clamp(18px,4vw,26px);font-weight:700;margin-top:10px}
+.badges{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:16px}
+.badge{border:1px solid var(--gold);color:var(--gold2);border-radius:999px;padding:4px 14px;font-size:13px;background:rgba(212,175,55,.10)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow);margin:16px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px;cursor:pointer;box-shadow:var(--shadow);transition:.2s}
+.tile:hover{transform:translateY(-3px);border-color:var(--gold)}
+.tile .ic{font-size:30px}.tile h3{margin:6px 0 2px}.tile p{margin:0;color:var(--muted);font-size:14px}
+button.btn{background:linear-gradient(120deg,var(--gold),#b8912a);color:#1a1405;border:0;border-radius:12px;padding:11px 22px;font:inherit;font-weight:700;cursor:pointer}
+button.btn:hover{filter:brightness(1.08)}
+button.ghost{background:none;border:1px solid var(--gold);color:var(--text);border-radius:12px;padding:10px 18px;font:inherit;cursor:pointer}
+button.small{padding:6px 12px;font-size:13px;border-radius:9px}
+input,select,textarea{width:100%;padding:11px 14px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--text);font:inherit;margin:6px 0}
+label{font-weight:600;font-size:14px}
+.muted{color:var(--muted)} .gold{color:#b8912a} [data-theme=dark] .gold{color:var(--gold2)}
+.bar{height:12px;background:var(--line);border-radius:99px;overflow:hidden}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--gold),var(--gold2));border-radius:99px;transition:.4s}
+.stat{text-align:center}.stat b{font-size:28px;color:#b8912a;display:block}[data-theme=dark] .stat b{color:var(--gold2)}
+.lesson{display:flex;gap:12px;align-items:center;padding:14px;border:1px solid var(--line);border-radius:14px;margin:10px 0;background:var(--card);cursor:pointer}
+.lesson:hover{border-color:var(--gold)}
+.lesson .num{width:42px;height:42px;flex:none;border-radius:50%;background:var(--navy2);color:var(--gold2);display:grid;place-items:center;font-weight:700}
+.lesson.done .num{background:var(--ok);color:#fff}
+.vocab{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
+.vcard{border:1px solid var(--line);border-radius:14px;padding:14px;background:var(--card)}
+.vcard .w{font-size:22px;font-weight:700}
+.opt{display:block;width:100%;text-align:right;padding:13px 16px;margin:8px 0;border:2px solid var(--line);border-radius:14px;background:var(--card);color:var(--text);font:inherit;cursor:pointer}
+.opt:hover{border-color:var(--gold)} .opt.right{border-color:var(--ok);background:rgba(29,158,108,.12)} .opt.wrong{border-color:var(--bad);background:rgba(214,69,69,.10)}
+.chip{display:inline-block;padding:8px 14px;margin:4px;border:2px solid var(--gold);border-radius:99px;cursor:pointer;background:var(--card);font-weight:600}
+.chip.used{opacity:.3;pointer-events:none}
+.flash{perspective:800px;max-width:480px;margin:18px auto}
+.flashin{position:relative;min-height:240px;transition:.5s;transform-style:preserve-3d;cursor:pointer}
+.flash.flip .flashin{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;border-radius:22px;display:grid;place-items:center;text-align:center;padding:24px;box-shadow:var(--shadow)}
+.face.front{background:linear-gradient(130deg,var(--navy),var(--indigo));color:#fff}
+.face.back{background:var(--card);border:2px solid var(--gold);transform:rotateY(180deg)}
+.chat{max-height:420px;overflow:auto;padding:6px}
+.msg{max-width:85%;padding:10px 14px;border-radius:16px;margin:8px 0;white-space:pre-wrap}
+.msg.me{background:var(--navy2);color:#fff;margin-inline-start:auto}
+.msg.tutor{background:var(--card);border:1px solid var(--line)}
+.cert{border:4px double var(--gold);border-radius:20px;padding:36px;text-align:center;background:linear-gradient(160deg,#fffdf4,#f7efda);color:#141a33}
+.modal{position:fixed;inset:0;background:rgba(5,8,25,.65);display:grid;place-items:center;z-index:100;padding:18px}
+.modal .box{background:var(--card);border-radius:22px;padding:26px;max-width:460px;width:100%;text-align:center;box-shadow:var(--shadow)}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.toast{position:fixed;bottom:22px;inset-inline:0;margin:auto;width:fit-content;max-width:90%;background:var(--navy);color:#fff;padding:12px 22px;border-radius:99px;z-index:120;box-shadow:var(--shadow)}
+footer{text-align:center;color:var(--muted);padding:26px;font-size:13px}
+@media(max-width:640px){nav button{padding:6px 7px;font-size:13px}.hero{padding:26px 16px}}
+</style>
+</head>
+<body>
+<header><div class="hwrap">
+<div class="logo" onclick="go('home')"><div class="cap">🎓</div><div><b class="en">LINGUA PRO</b><small class="en">Learn English. Live Confidently.</small></div></div>
+<nav id="nav"></nav>
+</div></header>
+<div style="max-width:1100px;margin:14px auto 0;padding:0 16px"><div class="card" style="display:flex;gap:12px;align-items:center;flex-wrap:wrap"><b>🎓 تطبيق أندرويد — LINGUA PRO v1.0</b><a href="lingua-pro.apk" download><button class="btn">تحميل التطبيق</button></a><span class="muted">Learn English. Live Confidently. — يعمل بدون إنترنت</span></div></div><main id="app"></main>
+<footer>LINGUA PRO — من الصفر إلى الطلاقة، خطوة بخطوة 🎓<br><span class="muted">شهادات المنصة شهادات إتمام داخلية وليست مؤهلًا معتمدًا رسميًا.</span></footer>
+<script>
+"use strict";
+const VERSION_CODE=1, VERSION_NAME="1.0";
+const UPDATE_URL="https://mahm9udm9hamed.github.io/lingua-pro/version.json";
+const $=s=>document.querySelector(s), app=$("#app");
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const today=()=>new Date().toISOString().slice(0,10);
+let S;
+try{S=JSON.parse(localStorage.getItem("linguapro")||"null")}catch(e){S=null}
+if(!S)S={profile:null,onboarded:false,level:"Pre-A1",goalMin:10,xp:0,streak:0,lastDay:"",done:{},scores:{},favs:{},srs:{},studySec:0,theme:"system",certs:[],badges:{},tutorLog:[]};
+const save=()=>localStorage.setItem("linguapro",JSON.stringify(S));
+function toast(m){const t=document.createElement("div");t.className="toast";t.textContent=m;document.body.appendChild(t);setTimeout(()=>t.remove(),3200)}
+function addXP(n,why){S.xp+=n;const d=today();if(S.lastDay!==d){const y=new Date(Date.now()-864e5).toISOString().slice(0,10);S.streak=(S.lastDay===y)?S.streak+1:1;S.lastDay=d}checkBadges();save();if(why)toast("+"+n+" XP — "+why)}
+function checkBadges(){const done=Object.keys(S.done).length;const b={"أول درس 🎉":done>=1,"5 دروس 📚":done>=5,"10 دروس 🏆":done>=10,"100 XP ⭐":S.xp>=100,"500 XP 👑":S.xp>=500,"سلسلة 3 أيام 🔥":S.streak>=3,"سلسلة 7 أيام 🔥🔥":S.streak>=7,"10 كلمات مفضلة ❤️":Object.keys(S.favs).length>=10};for(const k in b)if(b[k]&&!S.badges[k]){S.badges[k]=today();setTimeout(()=>toast("شارة جديدة: "+k),600)}}
+/* الصوت: جسر أندرويد الأصلي أو نطق المتصفح */
+function speak(text,slow){try{if(window.Android&&Android.speak){Android.speak(text,slow?0.6:0.95);return}}catch(e){}
+ if("speechSynthesis" in window){speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang="en-US";u.rate=slow?0.6:0.95;const v=speechSynthesis.getVoices().find(v=>v.lang.startsWith("en"));if(v)u.voice=v;speechSynthesis.speak(u)}
+ else toast("النطق غير متاح على هذا الجهاز")}
+function applyTheme(){let t=S.theme;if(t==="system")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=t}
+/* ===== المنهج: Pre-A1 كامل + بداية A1 — محتوى أصلي ===== */
+const LESSONS=[
+{id:"p1",level:"Pre-A1",unit:"الوحدة 1: البداية",title:"الحروف والأصوات",icon:"🔤",
+ explain:"الإنجليزية فيها 26 حرفًا. خمسة حروف متحركة (vowels) هي A E I O U، وباقي الحروف ساكنة (consonants). اسمع نطق كل كلمة وكررها بصوت عالٍ، فالنطق من أول يوم يبني ثقتك.",
+ vocab:[["apple","تفاحة","آبِل"],["book","كتاب","بوك"],["cat","قطة","كات"],["dog","كلب","دوج"],["egg","بيضة","إج"],["fish","سمكة","فيش"],["go","يذهب","جو"],["hat","قبعة","هات"]],
+ grammar:{t:"الحروف المتحركة",b:"A E I O U هي الحروف المتحركة. كل كلمة إنجليزية تقريبًا تحتاج حرفًا متحركًا واحدًا على الأقل: c-a-t فيها a، وd-o-g فيها o."},
+ examples:[["A is for apple.","حرف A لكلمة تفاحة."],["I see a cat.","أنا أرى قطة."]],arrange:"I see a cat"},
+{id:"p2",level:"Pre-A1",unit:"الوحدة 1: البداية",title:"التحيات والتعارف",icon:"👋",
+ explain:"أول ما تقابل حد: Hello أو Hi. تسأل عن حاله: How are you? ويرد: I am fine, thank you. وللتعريف بنفسك: My name is... وتشرفنا: Nice to meet you.",
+ vocab:[["hello","مرحبًا","هلو"],["goodbye","وداعًا","جودباي"],["please","من فضلك","بليز"],["thank you","شكرًا لك","ثانك يو"],["sorry","آسف","سوري"],["yes","نعم","يس"],["no","لا","نو"],["friend","صديق","فريند"]],
+ grammar:{t:"My name is",b:"My name is + اسمك. مثال: My name is Mahmoud. وحرف I دائمًا كبير أينما جاء في الجملة."},
+ examples:[["Hello! How are you?","مرحبًا! كيف حالك؟"],["My name is Mahmoud. Nice to meet you.","اسمي محمود. سعيد بلقائك."]],arrange:"Nice to meet you"},
+{id:"p3",level:"Pre-A1",unit:"الوحدة 2: الأرقام والألوان",title:"الأرقام من 1 إلى 20",icon:"🔢",
+ explain:"الأرقام أساس كل حاجة: العمر، السعر، الوقت. احفظ من 1 إلى 10 أولًا، وبعدها 11 إلى 20 تأتي بنمط: thirteen, fourteen... لاحظ نهاية teen.",
+ vocab:[["one","واحد","وان"],["two","اثنان","تو"],["three","ثلاثة","ثري"],["four","أربعة","فور"],["five","خمسة","فايف"],["six","ستة","سكس"],["seven","سبعة","سفن"],["eight","ثمانية","إيت"],["nine","تسعة","ناين"],["ten","عشرة","تن"],["twenty","عشرون","توينتي"],["hundred","مائة","هندرد"]],
+ grammar:{t:"How many?",b:"للسؤال عن العدد: How many + جمع؟ مثال: How many books? والإجابة: Five books."},
+ examples:[["I have two brothers.","عندي أخوان."],["How many apples? Ten.","كم تفاحة؟ عشرة."]],arrange:"I have two brothers"},
+{id:"p4",level:"Pre-A1",unit:"الوحدة 2: الأرقام والألوان",title:"الألوان والأشياء",icon:"🎨",
+ explain:"الألوان تأتي قبل الاسم في الإنجليزية عكس العربية: a red car = سيارة حمراء. لاحظ الترتيب: اللون أولًا ثم الشيء.",
+ vocab:[["red","أحمر","رد"],["blue","أزرق","بلو"],["green","أخضر","جرين"],["yellow","أصفر","يلو"],["black","أسود","بلاك"],["white","أبيض","وايت"],["car","سيارة","كار"],["house","بيت","هاوس"],["phone","هاتف","فون"],["key","مفتاح","كي"]],
+ grammar:{t:"a / an",b:"a قبل صوت ساكن: a car, a book. وan قبل صوت متحرك: an apple, an egg. المعنى: واحد/واحدة لشيء غير محدد."},
+ examples:[["I have a red car.","عندي سيارة حمراء."],["This is an apple.","هذه تفاحة."]],arrange:"I have a red car"},
+{id:"p5",level:"Pre-A1",unit:"الوحدة 3: الناس والعائلة",title:"العائلة والضمائر",icon:"👨‍👩‍👧",
+ explain:"الضمائر: I أنا، you أنت، he هو، she هي، we نحن، they هم. هي بديل الأسماء وتختصر الكلام.",
+ vocab:[["mother","أم","ماذر"],["father","أب","فاذر"],["brother","أخ","براذر"],["sister","أخت","سستر"],["son","ابن","صن"],["daughter","ابنة","دوتر"],["man","رجل","مان"],["woman","امرأة","وومان"],["boy","ولد","بوي"],["girl","بنت","جيرل"]],
+ grammar:{t:"الضمائر",b:"I = أنا، you = أنت/أنتم، he = هو، she = هي، it = هو/هي لغير العاقل، we = نحن، they = هم."},
+ examples:[["She is my sister.","هي أختي."],["They are my friends.","هم أصدقائي."]],arrange:"She is my sister"},
+{id:"p6",level:"Pre-A1",unit:"الوحدة 3: الناس والعائلة",title:"فعل to be: am / is / are",icon:"🧩",
+ explain:"أهم فعل في الإنجليزية: I am، وhe/she/it is، وyou/we/they are. معناه «يكون» ويربط الشخص بصفته أو مكانه أو اسمه.",
+ vocab:[["happy","سعيد","هابي"],["sad","حزين","ساد"],["tired","متعب","تايرد"],["hungry","جائع","هنجري"],["teacher","معلم","تيتشر"],["student","طالب","ستودنت"],["doctor","طبيب","دوكتور"],["good","جيد","جود"]],
+ grammar:{t:"am / is / are",b:"I am — he/she/it is — you/we/they are. النفي: I am not, he is not (isn't), they are not (aren't). السؤال بقلب الترتيب: Are you happy?"},
+ examples:[["I am happy today.","أنا سعيد اليوم."],["He is a doctor.","هو طبيب."],["Are you a student?","هل أنت طالب؟"]],arrange:"I am happy today"},
+{id:"p7",level:"Pre-A1",unit:"الوحدة 4: يومي الأول",title:"أفعال كل يوم",icon:"🏃",
+ explain:"أفعال بسيطة تستخدمها كل يوم: eat يأكل، drink يشرب، go يذهب، come يأتي، see يرى، want يريد، like يحب. مع I/you/we/they يبقى الفعل كما هو.",
+ vocab:[["eat","يأكل","إيت"],["drink","يشرب","درينك"],["come","يأتي","كم"],["want","يريد","وانت"],["like","يحب / يعجبه","لايك"],["need","يحتاج","نيد"],["water","ماء","ووتر"],["food","طعام","فود"],["home","المنزل","هوم"],["school","مدرسة","سكول"]],
+ grammar:{t:"I want / I like",b:"I want + شيء: I want water. وI like + شيء: I like tea. ولو فعل بعد want نضيف to: I want to go."},
+ examples:[["I want water, please.","أريد ماءً من فضلك."],["I like my school.","أحب مدرستي."]],arrange:"I want water please"},
+{id:"p8",level:"Pre-A1",unit:"الوحدة 4: يومي الأول",title:"هذا وذاك: this / that",icon:"👉",
+ explain:"this للقريب منك (هذا)، وthat للبعيد (ذلك). وللجمع: these هؤلاء/هذه، وthose أولئك. مفيدة جدًا في التسوق والسؤال عن الأشياء.",
+ vocab:[["this","هذا","ذس"],["that","ذلك","ذات"],["here","هنا","هير"],["there","هناك","ذير"],["big","كبير","بيج"],["small","صغير","سمول"],["new","جديد","نيو"],["old","قديم / كبير السن","أولد"],["bag","حقيبة","باج"],["door","باب","دور"]],
+ grammar:{t:"this / that / these / those",b:"This is my bag. (قريب، مفرد) — That is your car. (بعيد، مفرد) — These are books. (قريب، جمع) — Those are keys. (بعيد، جمع)"},
+ examples:[["This bag is new.","هذه الحقيبة جديدة."],["That house is big.","ذلك البيت كبير."]],arrange:"This bag is new"},
+{id:"a1",level:"A1",unit:"الوحدة 1: الروتين",title:"المضارع البسيط: روتيني اليومي",icon:"⏰",
+ explain:"المضارع البسيط للعادات والحقائق: I wake up at six. مع he/she/it نضيف s للفعل: He wakes up. كلمات دالة: always دائمًا، usually عادة، every day كل يوم.",
+ vocab:[["wake up","يستيقظ","ويك أب"],["work","يعمل / عمل","وورك"],["study","يدرس","ستدي"],["sleep","ينام","سليب"],["morning","صباح","مورنينج"],["night","ليل","نايت"],["always","دائمًا","أولوايز"],["usually","عادةً","يوجوالي"],["every day","كل يوم","إفري داي"],["early","مبكرًا","إيرلي"]],
+ grammar:{t:"Present Simple",b:"I/you/we/they + فعل: They work. وhe/she/it + فعل+s: She works. النفي: I don't work / He doesn't work. السؤال: Do you work? / Does he work?"},
+ examples:[["I wake up early every day.","أستيقظ مبكرًا كل يوم."],["She studies English at night.","هي تدرس الإنجليزية ليلًا."]],arrange:"I wake up early every day"},
+{id:"a2",level:"A1",unit:"الوحدة 1: الروتين",title:"الطعام والشراب وطلب الطعام",icon:"🍽️",
+ explain:"في المطعم: Can I have...? من فضلك. وI'd like... = أودّ. اسأل عن السعر: How much is it?",
+ vocab:[["bread","خبز","برد"],["rice","أرز","رايس"],["chicken","دجاج","تشيكن"],["tea","شاي","تي"],["coffee","قهوة","كوفي"],["milk","حليب","ميلك"],["sugar","سكر","شوجر"],["menu","قائمة الطعام","منيو"],["bill","الفاتورة","بل"],["delicious","لذيذ","ديليشس"]],
+ grammar:{t:"Can I have...? / I'd like...",b:"Can I have the menu, please? — I'd like chicken and rice. I'd like أرقى وألطف من I want في الطلب."},
+ examples:[["Can I have the menu, please?","هل يمكنني الحصول على القائمة من فضلك؟"],["I'd like tea with milk.","أود شايًا بالحليب."]],arrange:"Can I have the menu please"},
+{id:"a3",level:"A1",unit:"الوحدة 2: المكان والحركة",title:"حروف الجر: أين الأشياء؟",icon:"📍",
+ explain:"in داخل، on على سطح، under تحت، next to بجانب، between بين. معها فعل to be: The book is on the table.",
+ vocab:[["table","طاولة","تيبل"],["chair","كرسي","تشير"],["room","غرفة","روم"],["kitchen","مطبخ","كيتشن"],["street","شارع","ستريت"],["city","مدينة","سيتي"],["near","قريب","نير"],["far","بعيد","فار"],["left","يسار","لفت"],["right","يمين / صحيح","رايت"]],
+ grammar:{t:"in / on / under / next to",b:"in the room (داخل الغرفة)، on the table (على الطاولة)، under the chair (تحت الكرسي)، next to me (بجانبي)."},
+ examples:[["The phone is on the table.","الهاتف على الطاولة."],["My house is near the school.","بيتي قريب من المدرسة."]],arrange:"The phone is on the table"},
+{id:"a4",level:"A1",unit:"الوحدة 2: المكان والحركة",title:"الماضي البسيط: أمس",icon:"🕰️",
+ explain:"للماضي نضيف ed غالبًا: work → worked، watch → watched. وأفعال شاذة تحفظ: go → went، see → saw، have → had. كلمات دالة: yesterday أمس، last night الليلة الماضية.",
+ vocab:[["yesterday","أمس","يسترداي"],["went","ذهب (ماضي go)","ونت"],["saw","رأى (ماضي see)","سو"],["had","كان لديه","هاد"],["watched","شاهد","ووتشد"],["visited","زار","فيزيتد"],["bought","اشترى","بوت"],["market","سوق","ماركت"],["movie","فيلم","موفي"],["busy","مشغول","بيزي"]],
+ grammar:{t:"Past Simple",b:"فعل منتظم + ed: played, visited. النفي: I didn't go. السؤال: Did you go? وبعد did يعود الفعل لأصله بدون ed."},
+ examples:[["Yesterday I went to the market.","أمس ذهبت إلى السوق."],["We watched a good movie.","شاهدنا فيلمًا جيدًا."]],arrange:"Yesterday I went to the market"}
+];
+const ALLVOCAB=[];LESSONS.forEach(L=>L.vocab.forEach(v=>ALLVOCAB.push({w:v[0],ar:v[1],pron:v[2],lesson:L.id,level:L.level})));
+const PLACEMENT=[
+{q:"معنى كلمة book؟",opts:["كتاب","قلم","باب","بيت"],a:0},
+{q:"أكمل: I ___ happy.",opts:["is","am","are","be"],a:1},
+{q:"معنى كلمة water؟",opts:["طعام","ماء","شاي","حليب"],a:1},
+{q:"أكمل: She ___ English every day.",opts:["study","studies","studying","studied"],a:1},
+{q:"ماضي go هو؟",opts:["goed","went","gone to","goes"],a:1},
+{q:"أكمل: The cat is ___ the table (تحت).",opts:["on","in","under","at"],a:2},
+{q:"معنى usually؟",opts:["أبدًا","عادةً","أمس","غدًا"],a:1},
+{q:"أكمل: ___ you like coffee?",opts:["Does","Do","Is","Are"],a:1}];
+const WRITING=[
+{level:"Pre-A1",prompt:"اكتب جملة تعرف فيها بنفسك: اسمك ومن أين أنت.",keys:["my name is"],hint:"My name is ... . I am from Egypt."},
+{level:"Pre-A1",prompt:"اكتب جملة عن شيء تحبه.",keys:["i like"],hint:"I like tea. / I like my school."},
+{level:"A1",prompt:"اكتب جملتين عن روتينك الصباحي.",keys:["i wake up"],hint:"I wake up at six. I drink tea."},
+{level:"A1",prompt:"اكتب جملة في الماضي عن أمس.",keys:["yesterday"],hint:"Yesterday I went to the market."}];
+const TUTOR_RULES=[
+{re:/\bi is\b/i,fix:"الصواب: I am (وليس I is). مع I دائمًا am."},
+{re:/\bhe go\b/i,fix:"الصواب: He goes. مع he/she/it نضيف s للفعل في المضارع البسيط."},
+{re:/\bshe go\b/i,fix:"الصواب: She goes."},
+{re:/\bi doesn't\b/i,fix:"الصواب: I don't. كلمة doesn't مع he/she/it فقط."},
+{re:/\bthey is\b/i,fix:"الصواب: They are."},
+{re:/\byesterday i go\b/i,fix:"مع yesterday نستخدم الماضي: Yesterday I went."},
+{re:/\ba apple\b/i,fix:"الصواب: an apple، لأن apple تبدأ بصوت متحرك."},
+{re:/\bmore better\b/i,fix:"الصواب: better فقط، بدون more."}];
+/* ===== الواجهة ===== */
+const NAV=[["home","🏠 الرئيسية"],["lessons","📚 الدروس"],["vocab","🃏 الكلمات"],["grammar","🧩 القواعد"],["listen","🎧 الاستماع"],["speak","🎤 التحدث"],["write","✍️ الكتابة"],["tutor","🤖 المعلم"],["tests","📝 الاختبارات"],["dash","📊 تقدمي"],["profile","👤 حسابي"]];
+let view="home";
+function renderNav(){$("#nav").innerHTML=NAV.map(n=>`<button class="${view===n[0]?"on":""}" onclick="go('${n[0]}')">${n[1]}</button>`).join("")}
+function go(v){view=v;renderNav();window.scrollTo(0,0);VIEWS[v]()}
+const doneCount=()=>Object.keys(S.done).length;
+const levelLessons=l=>LESSONS.filter(x=>x.level===l);
+const nextLesson=()=>LESSONS.find(l=>!S.done[l.id])||LESSONS[LESSONS.length-1];
+function heroHTML(){return `<div class="hero"><div class="bigcap">🎓</div><h1 class="en">LINGUA PRO</h1>
+<div class="slogan en">Learn English. Live Confidently.</div>
+<div class="ar">من الصفر إلى الطلاقة، خطوة بخطوة</div>
+<div class="badges"><span class="badge">Arabic First</span><span class="badge en">A1–C2</span><span class="badge">AI Learning</span></div></div>`}
+const VIEWS={};
+VIEWS.home=function(){
+ const nl=nextLesson(),pct=Math.round(doneCount()/LESSONS.length*100);
+ app.innerHTML=heroHTML()+`
+ <div class="card"><div class="row" style="justify-content:space-between"><div><h2 style="margin:0">أهلًا ${esc(S.profile?.name||"بك")} 👋</h2>
+ <p class="muted" style="margin:4px 0">مستواك: <b>${esc(S.level)}</b> • هدفك اليومي: ${S.goalMin} دقائق • سلسلة التعلم: ${S.streak} يوم 🔥</p></div>
+ <div class="stat"><b>${S.xp}</b>نقطة XP ⭐</div></div>
+ <div class="bar"><i style="width:${pct}%"></i></div><p class="muted">أنجزت ${doneCount()} من ${LESSONS.length} درسًا (${pct}%)</p>
+ <button class="btn" onclick="openLesson('${nl.id}')">▶ أكمل: ${esc(nl.title)}</button>
+ <button class="ghost" onclick="go('vocab');setTimeout(()=>flashMode(),50)">🃏 مراجعة كلمات اليوم</button></div>
+ <div class="grid">
+ ${[["lessons","📚","الدروس","مسار Pre-A1 كامل وبداية A1 بشرح عربي"],["vocab","🃏","الكلمات","بطاقات ومراجعة متباعدة ومفضلة"],["grammar","🧩","أكاديمية القواعد","شرح عربي وأمثلة وتمارين"],["listen","🎧","الاستماع","اسمع واختر وإملاء بسرعتين"],["speak","🎤","التحدث","كرر وسجل صوتك واسمع نفسك"],["write","✍️","الكتابة","تمارين كتابة بتصحيح فوري"],["tutor","🤖","المعلم الذكي","اسأل وصحح وتدرب على المحادثة"],["tests","📝","الاختبارات","تحديد مستوى واختبارات مستوى"],["dash","📊","لوحة تقدمي","نقاط وشارات وشهادات"]].map(t=>`<div class="tile" onclick="go('${t[0]}')"><div class="ic">${t[1]}</div><h3>${t[2]}</h3><p>${t[3]}</p></div>`).join("")}
+ </div>
+ <div class="card"><h3>🗺️ خريطة المستويات CEFR</h3><p class="muted">Pre-A1 وA1 متاحان الآن بمحتوى حقيقي. مستويات A2 إلى C2 تُضاف تباعًا بنفس الجودة — لن نعرض دروسًا فارغة.</p>
+ <div class="row">${["Pre-A1","A1","A2","B1","B2","C1","C2"].map(l=>`<span class="badge" style="color:inherit;border-color:var(--gold)">${l} ${levelLessons(l).length?"• "+levelLessons(l).length+" دروس":"• قريبًا"}</span>`).join("")}</div></div>`;
+};
+VIEWS.lessons=function(){
+ let h=`<h2>📚 الدروس</h2>`;
+ for(const lv of["Pre-A1","A1"]){h+=`<div class="card"><h3>${lv==="Pre-A1"?"🌱 Pre-A1 — من الصفر تمامًا":"🌿 A1 — المبتدئ"}</h3>`;
+  let unit="";for(const L of levelLessons(lv)){if(L.unit!==unit){unit=L.unit;h+=`<p class="gold"><b>${esc(unit)}</b></p>`}
+   h+=`<div class="lesson ${S.done[L.id]?"done":""}" onclick="openLesson('${L.id}')"><div class="num">${S.done[L.id]?"✓":L.icon}</div>
+   <div style="flex:1"><b>${esc(L.title)}</b><div class="muted" style="font-size:13px">${L.vocab.length} كلمات • شرح عربي • تمارين • ${S.scores[L.id]!=null?"آخر نتيجة: "+S.scores[L.id]+"%":"لم يُكمل بعد"}</div></div><span>◀</span></div>`}
+  h+=`</div>`}
+ app.innerHTML=h;
+};
+let curLesson=null,quiz=null;
+function openLesson(id){curLesson=LESSONS.find(l=>l.id===id);const L=curLesson;const t0=Date.now();
+ app.innerHTML=`<button class="ghost small" onclick="go('lessons')">→ كل الدروس</button>
+ <div class="card"><h2 style="margin:0">${L.icon} ${esc(L.title)}</h2><p class="muted">${L.level} • ${esc(L.unit)}</p>
+ <p>${esc(L.explain)}</p>
+ <h3>🃏 كلمات الدرس</h3><div class="vocab">${L.vocab.map(v=>`<div class="vcard"><div class="w en">${esc(v[0])}</div><div>${esc(v[1])} <span class="muted">(${esc(v[2])})</span></div>
+ <div class="row" style="margin-top:8px"><button class="ghost small" onclick="speak('${esc(v[0])}')">🔊 اسمع</button>
+ <button class="ghost small" onclick="toggleFav('${esc(v[0])}',this)">${S.favs[v[0]]?"❤️ مفضلة":"🤍 أضف للمفضلة"}</button></div></div>`).join("")}</div>
+ <h3>🧩 القاعدة: ${esc(L.grammar.t)}</h3><p>${esc(L.grammar.b)}</p>
+ <h3>💬 أمثلة</h3>${L.examples.map(e=>`<div class="lesson" style="cursor:default"><div style="flex:1"><div class="en" style="font-size:19px">${esc(e[0])}</div><div class="muted">${esc(e[1])}</div></div>
+ <button class="ghost small" onclick="speak(\`${esc(e[0])}\`)">🔊</button><button class="ghost small" onclick="speak(\`${esc(e[0])}\`,true)">🐢 بطيء</button></div>`).join("")}
+ <div class="row" style="margin-top:14px"><button class="btn" onclick="startQuiz('${L.id}')">✏️ ابدأ تمارين الدرس</button></div>
+ <div id="quizbox"></div></div>`;
+ window._lessonT0=t0;
+}
+function toggleFav(w,btn){if(S.favs[w])delete S.favs[w];else S.favs[w]=1;checkBadges();save();if(btn)btn.textContent=S.favs[w]?"❤️ مفضلة":"🤍 أضف للمفضلة"}
+function buildQuiz(L){const qs=[];const pool=ALLVOCAB.filter(v=>v.w!==undefined);
+ shuffle(L.vocab).slice(0,4).forEach(v=>{const wrong=shuffle(pool.filter(x=>x.ar!==v[1])).slice(0,3).map(x=>x.ar);
+  qs.push({type:"mcq",q:`معنى كلمة «${v[0]}»؟`,opts:shuffle([v[1],...wrong]),a:v[1],say:v[0]})});
+ const v=shuffle(L.vocab)[0];const wrong=shuffle(pool.filter(x=>x.w!==v[0])).slice(0,3).map(x=>x.w);
+ qs.push({type:"mcq",q:`ما الكلمة الإنجليزية لـ«${v[1]}»؟`,opts:shuffle([v[0],...wrong]),a:v[0]});
+ const ex=shuffle(L.examples)[0];const wrongAr=shuffle(LESSONS.flatMap(x=>x.examples).filter(e=>e[1]!==ex[1])).slice(0,3).map(e=>e[1]);
+ qs.push({type:"listen",q:"اسمع الجملة واختر معناها:",say:ex[0],opts:shuffle([ex[1],...wrongAr]),a:ex[1]});
+ qs.push({type:"arrange",q:"رتّب الكلمات لتكوين جملة صحيحة:",words:shuffle(L.arrange.split(" ")),a:L.arrange});
+ const wv=shuffle(L.vocab)[0];qs.push({type:"write",q:`اكتب الكلمة الإنجليزية لـ«${wv[1]}»:`,a:wv[0].toLowerCase(),hint:"تبدأ بحرف "+wv[0][0]});
+ return qs}
+function startQuiz(id){const L=LESSONS.find(l=>l.id===id);quiz={L,qs:buildQuiz(L),i:0,score:0,picked:[]};renderQ()}
+function renderQ(){const box=$("#quizbox");if(!box)return;const q=quiz.qs[quiz.i];
+ if(!q){const pct=Math.round(quiz.score/quiz.qs.length*100);const L=quiz.L;
+  S.scores[L.id]=Math.max(S.scores[L.id]||0,pct);const first=!S.done[L.id];S.done[L.id]=today();
+  S.studySec+=Math.max(30,Math.round((Date.now()-(window._lessonT0||Date.now()))/1000));save();
+  addXP(first?20:5,first?"أكملت درسًا جديدًا":"مراجعة درس");
+  const nl=nextLesson();
+  box.innerHTML=`<div class="card" style="text-align:center"><h3>${pct>=70?"🎉 أحسنت!":"💪 محاولة جيدة، راجع وحاول تاني"}</h3>
+  <div class="stat"><b>${pct}%</b>نتيجتك (${quiz.score} من ${quiz.qs.length})</div>
+  <div class="row" style="justify-content:center;margin-top:12px">
+  ${nl.id!==L.id?`<button class="btn" onclick="openLesson('${nl.id}')">الدرس التالي: ${esc(nl.title)} ◀</button>`:`<button class="btn" onclick="go('dash')">🏆 شوف شهادتك في تقدمي</button>`}
+  <button class="ghost" onclick="startQuiz('${L.id}')">🔁 إعادة التمارين</button></div></div>`;checkCerts();return}
+ let h=`<div class="card"><p class="muted">سؤال ${quiz.i+1} من ${quiz.qs.length} • النقاط: ${quiz.score}</p><div class="bar"><i style="width:${quiz.i/quiz.qs.length*100}%"></i></div><h3>${esc(q.q)}</h3>`;
+ if(q.type==="listen")h+=`<div class="row"><button class="btn" onclick="speak(\`${esc(q.say)}\`)">🔊 اسمع الجملة</button><button class="ghost" onclick="speak(\`${esc(q.say)}\`,true)">🐢 ببطء</button></div>`;
+ if(q.say&&q.type==="mcq")h+=`<button class="ghost small" onclick="speak('${esc(q.say)}')">🔊 اسمع الكلمة</button>`;
+ if(q.opts)h+=q.opts.map(o=>`<button class="opt" onclick="answerOpt(this,'${esc(o).replace(/'/g,"\\'")}')">${esc(o)}</button>`).join("");
+ if(q.type==="arrange"){quiz.picked=[];h+=`<div id="picked" class="card en" style="min-height:56px;text-align:center;font-size:19px"></div>
+  <div class="en" style="text-align:center">${q.words.map((w,i)=>`<span class="chip" id="chip${i}" onclick="pickWord(${i},'${esc(w)}')">${esc(w)}</span>`).join("")}</div>
+  <div class="row" style="justify-content:center"><button class="ghost small" onclick="renderQ()">↩ إعادة الترتيب</button><button class="btn" onclick="checkArrange()">تحقق ✓</button></div>`}
+ if(q.type==="write")h+=`<p class="muted">تلميح: ${esc(q.hint)}</p><input id="wans" class="en" placeholder="Type the word..." autocomplete="off"><button class="btn" onclick="checkWrite()">تحقق ✓</button>`;
+ h+=`<div id="feedback"></div></div>`;box.innerHTML=h;box.scrollIntoView({behavior:"smooth"})}
+function feedback(ok,msg){const f=$("#feedback");f.innerHTML=`<p style="color:${ok?"var(--ok)":"var(--bad)"};font-weight:700">${ok?"✅ صحيح! ":"❌ "}${esc(msg||"")}</p>
+ <button class="btn" onclick="quiz.i++;renderQ()">${quiz.i+1>=quiz.qs.length?"عرض النتيجة 🏁":"السؤال التالي ◀"}</button>`;if(ok)quiz.score++}
+function answerOpt(btn,val){const q=quiz.qs[quiz.i];document.querySelectorAll(".opt").forEach(o=>o.disabled=true);
+ const ok=val===q.a;btn.classList.add(ok?"right":"wrong");
+ if(!ok)document.querySelectorAll(".opt").forEach(o=>{if(o.textContent===q.a)o.classList.add("right")});
+ feedback(ok,ok?"":"الإجابة الصحيحة: "+q.a)}
+function pickWord(i,w){quiz.picked.push(w);$("#chip"+i).classList.add("used");$("#picked").textContent=quiz.picked.join(" ")}
+function checkArrange(){const q=quiz.qs[quiz.i];const ok=quiz.picked.join(" ").toLowerCase()===q.a.toLowerCase();feedback(ok,ok?"":"الجملة الصحيحة: "+q.a)}
+function checkWrite(){const q=quiz.qs[quiz.i];const v=($("#wans").value||"").trim().toLowerCase();feedback(v===q.a,v===q.a?"":"الكلمة الصحيحة: "+q.a)}
+function checkCerts(){for(const lv of["Pre-A1","A1"]){const ls=levelLessons(lv);
+ if(ls.length&&ls.every(l=>S.done[l.id])&&!S.certs.find(c=>c.level===lv)){
+  S.certs.push({level:lv,date:today(),id:"LP-"+lv.replace("-","")+"-"+Math.random().toString(36).slice(2,8).toUpperCase(),name:S.profile?.name||"طالب LINGUA PRO"});save();
+  setTimeout(()=>toast("🏆 مبروك! شهادة إتمام "+lv+" جاهزة في «تقدمي»"),800)}}}
+/* ===== الكلمات ===== */
+let vocabFilter="all";
+VIEWS.vocab=function(){
+ app.innerHTML=`<h2>🃏 كلماتي</h2>
+ <div class="row"><button class="btn" onclick="flashMode()">🔁 مراجعة بالبطاقات (تكرار متباعد)</button>
+ <button class="ghost" onclick="vocabFilter='all';VIEWS.vocab()">الكل (${ALLVOCAB.length})</button>
+ <button class="ghost" onclick="vocabFilter='fav';VIEWS.vocab()">❤️ المفضلة (${Object.keys(S.favs).length})</button>
+ <button class="ghost" onclick="vocabFilter='Pre-A1';VIEWS.vocab()">Pre-A1</button>
+ <button class="ghost" onclick="vocabFilter='A1';VIEWS.vocab()">A1</button></div>
+ <input id="vsearch" placeholder="🔍 ابحث بالإنجليزية أو العربية..." oninput="renderVocabList()">
+ <div id="vlist"></div><div id="flashbox"></div>`;
+ renderVocabList();
+};
+function renderVocabList(){const q=($("#vsearch")?.value||"").trim().toLowerCase();
+ let list=ALLVOCAB.filter(v=>(vocabFilter==="all"||(vocabFilter==="fav"?S.favs[v.w]:v.level===vocabFilter))&&(!q||v.w.toLowerCase().includes(q)||v.ar.includes(q)));
+ $("#vlist").innerHTML=list.length?`<div class="vocab">${list.map(v=>`<div class="vcard"><div class="w en">${esc(v.w)}</div>
+ <div>${esc(v.ar)} <span class="muted">(${esc(v.pron)})</span> <span class="badge" style="color:inherit">${v.level}</span></div>
+ <div class="row" style="margin-top:8px"><button class="ghost small" onclick="speak('${esc(v.w)}')">🔊</button>
+ <button class="ghost small" onclick="toggleFav('${esc(v.w)}',this);renderVocabList()">${S.favs[v.w]?"❤️":"🤍"}</button></div></div>`).join("")}</div>`
+ :`<div class="card">لا توجد كلمات مطابقة. جرّب كلمة أخرى أو أضف كلمات للمفضلة من الدروس ❤️</div>`}
+let flashQ=[],flashI=0;
+function flashMode(){const d=today();
+ flashQ=ALLVOCAB.filter(v=>!S.srs[v.w]||S.srs[v.w].due<=d);
+ if(!flashQ.length)flashQ=shuffle(ALLVOCAB).slice(0,10); else flashQ=shuffle(flashQ).slice(0,20);
+ flashI=0;renderFlash();$("#flashbox")?.scrollIntoView({behavior:"smooth"})}
+function renderFlash(){const box=$("#flashbox");if(!box)return;const v=flashQ[flashI];
+ if(!v){box.innerHTML=`<div class="card" style="text-align:center"><h3>🎉 خلصت مراجعة اليوم!</h3><p class="muted">الكلمات اللي عرفتها هترجع بعد أيام أطول، واللي نسيتها هترجع بكرة.</p></div>`;addXP(10,"مراجعة كلمات");return}
+ box.innerHTML=`<p class="muted" style="text-align:center">بطاقة ${flashI+1} من ${flashQ.length} — دوس على البطاقة لقلبها</p>
+ <div class="flash" id="flashcard" onclick="this.classList.toggle('flip')"><div class="flashin">
+ <div class="face front"><div><div class="en" style="font-size:40px;font-weight:700">${esc(v.w)}</div><div>(${esc(v.pron)})</div>
+ <button class="btn small" onclick="event.stopPropagation();speak('${esc(v.w)}')">🔊 اسمع النطق</button></div></div>
+ <div class="face back"><div><div style="font-size:34px;font-weight:700">${esc(v.ar)}</div><div class="muted">${v.level}</div></div></div>
+ </div></div>
+ <div class="row" style="justify-content:center"><button class="ghost" onclick="rateFlash(false)">😕 نسيتها</button>
+ <button class="btn" onclick="rateFlash(true)">✅ عرفتها</button></div>`}
+function rateFlash(known){const v=flashQ[flashI];const cur=S.srs[v.w]||{box:0};
+ cur.box=known?Math.min(cur.box+1,5):0;const days=[1,1,3,7,14,30][cur.box];
+ cur.due=new Date(Date.now()+days*864e5).toISOString().slice(0,10);S.srs[v.w]=cur;save();flashI++;renderFlash()}
+/* ===== القواعد ===== */
+VIEWS.grammar=function(){
+ app.innerHTML=`<h2>🧩 أكاديمية القواعد</h2><p class="muted">كل قاعدة بشرح عربي بسيط وأمثلة من دروسك. دوس على أي قاعدة لفتح درسها وتمارينها.</p>`+
+ LESSONS.map(L=>`<div class="card"><h3 style="margin-top:0">${esc(L.grammar.t)} <span class="badge" style="color:inherit">${L.level}</span></h3>
+ <p>${esc(L.grammar.b)}</p>${L.examples.map(e=>`<p><span class="en"><b>${esc(e[0])}</b></span> — ${esc(e[1])} <button class="ghost small" onclick="speak(\`${esc(e[0])}\`)">🔊</button></p>`).join("")}
+ <button class="ghost small" onclick="openLesson('${L.id}')">📚 افتح الدرس والتمارين</button></div>`).join("");
+};
+/* ===== الاستماع ===== */
+let listenQ=null;
+VIEWS.listen=function(){newListen()};
+function newListen(){const pool=LESSONS.flatMap(L=>L.examples.map(e=>({en:e[0],ar:e[1]})));
+ const ex=pool[Math.floor(Math.random()*pool.length)];
+ const wrong=shuffle(pool.filter(x=>x.ar!==ex.ar)).slice(0,3).map(x=>x.ar);
+ listenQ={ex,opts:shuffle([ex.ar,...wrong])};
+ app.innerHTML=`<h2>🎧 أكاديمية الاستماع</h2><div class="card"><h3>اسمع واختر المعنى الصحيح</h3>
+ <div class="row"><button class="btn" onclick="speak(\`${esc(ex.en)}\`)">🔊 تشغيل</button>
+ <button class="ghost" onclick="speak(\`${esc(ex.en)}\`,true)">🐢 ببطء</button>
+ <button class="ghost" onclick="document.getElementById('transcript').style.display='block'">📜 إظهار النص</button></div>
+ <p id="transcript" class="en" style="display:none;font-size:19px">${esc(ex.en)}</p>
+ <div id="lopts">${listenQ.opts.map(o=>`<button class="opt" onclick="answerListen(this,'${esc(o).replace(/'/g,"\\'")}')">${esc(o)}</button>`).join("")}</div>
+ <div id="lfeed"></div></div>
+ <div class="card"><h3>✍️ إملاء: اسمع واكتب الجملة</h3>
+ <div class="row"><button class="btn" onclick="speak(\`${esc(ex.en)}\`,true)">🔊 اسمع ببطء</button></div>
+ <input id="dict" class="en" placeholder="Type what you hear..." autocomplete="off">
+ <button class="btn" onclick="checkDict()">تحقق ✓</button><div id="dfeed"></div></div>`}
+function answerListen(btn,val){const ok=val===listenQ.ex.ar;document.querySelectorAll("#lopts .opt").forEach(o=>o.disabled=true);
+ btn.classList.add(ok?"right":"wrong");if(ok)addXP(3,"تمرين استماع");
+ $("#lfeed").innerHTML=`<p style="font-weight:700;color:${ok?"var(--ok)":"var(--bad)"}">${ok?"✅ أحسنت!":"❌ المعنى الصحيح: "+esc(listenQ.ex.ar)}</p>
+ <button class="btn" onclick="newListen()">جملة جديدة ◀</button>`}
+function checkDict(){const norm=s=>s.toLowerCase().replace(/[^a-z ]/g,"").replace(/\s+/g," ").trim();
+ const ok=norm($("#dict").value)===norm(listenQ.ex.en);if(ok)addXP(5,"إملاء صحيح");
+ $("#dfeed").innerHTML=`<p style="font-weight:700;color:${ok?"var(--ok)":"var(--bad)"}">${ok?"✅ إملاء صحيح تمامًا!":"❌ الجملة الصحيحة: "+esc(listenQ.ex.en)}</p>`}
+/* ===== التحدث ===== */
+let speakSent=null,mediaRec=null,audioChunks=[];
+VIEWS.speak=function(){const pool=LESSONS.flatMap(L=>L.examples);speakSent=pool[Math.floor(Math.random()*pool.length)];
+ app.innerHTML=`<h2>🎤 أكاديمية التحدث</h2><div class="card" style="text-align:center">
+ <p class="muted">اسمع الجملة، كررها بصوت عالٍ، وسجل صوتك لتسمع نفسك وتقارن.</p>
+ <div class="en" style="font-size:26px;font-weight:700">${esc(speakSent[0])}</div><p>${esc(speakSent[1])}</p>
+ <div class="row" style="justify-content:center"><button class="btn" onclick="speak(\`${esc(speakSent[0])}\`)">🔊 اسمع النموذج</button>
+ <button class="ghost" onclick="speak(\`${esc(speakSent[0])}\`,true)">🐢 ببطء</button>
+ <button class="ghost" onclick="VIEWS.speak()">🔀 جملة أخرى</button></div>
+ <hr style="border-color:var(--line);margin:18px 0">
+ <div class="row" style="justify-content:center"><button class="btn" id="recbtn" onclick="toggleRec()">⏺ سجل صوتك</button>
+ <button class="ghost" onclick="recognize()">🗣️ تحويل كلامي لنص (إن توفر)</button></div>
+ <div id="recout" style="margin-top:12px"></div>
+ <p class="muted" style="font-size:13px">ملحوظة صادقة: التسجيل والمقارنة الذاتية يعملان الآن. تقييم النطق بدرجة دقيقة يحتاج خدمة تقييم نطق خارجية، ولن ندّعي درجة غير حقيقية.</p></div>`};
+async function toggleRec(){const out=$("#recout"),btn=$("#recbtn");
+ if(mediaRec&&mediaRec.state==="recording"){mediaRec.stop();btn.textContent="⏺ سجل صوتك";return}
+ try{const stream=await navigator.mediaDevices.getUserMedia({audio:true});audioChunks=[];
+  mediaRec=new MediaRecorder(stream);mediaRec.ondataavailable=e=>audioChunks.push(e.data);
+  mediaRec.onstop=()=>{stream.getTracks().forEach(t=>t.stop());
+   const url=URL.createObjectURL(new Blob(audioChunks,{type:mediaRec.mimeType||"audio/webm"}));
+   out.innerHTML=`<p>🎧 اسمع تسجيلك وقارنه بالنموذج:</p><audio controls src="${url}" style="width:100%"></audio>`;addXP(5,"تدريب تحدث")};
+  mediaRec.start();btn.textContent="⏹ إيقاف التسجيل";out.innerHTML="<p>🔴 جارٍ التسجيل... اتكلم دلوقتي</p>"}
+ catch(e){out.innerHTML="<p>⚠️ لم نتمكن من فتح الميكروفون. اسمح للتطبيق باستخدام الميكروفون من إعدادات الهاتف وحاول تاني.</p>"}}
+function recognize(){const SR=window.SpeechRecognition||window.webkitSpeechRecognition;const out=$("#recout");
+ if(!SR){out.innerHTML="<p>⚠️ تحويل الكلام لنص غير متاح في هذا المتصفح/الجهاز. استخدم التسجيل والمقارنة الذاتية.</p>";return}
+ const r=new SR();r.lang="en-US";out.innerHTML="<p>🎙️ اتكلم بالإنجليزية دلوقتي...</p>";
+ r.onresult=e=>{const t=e.results[0][0].transcript;
+  const norm=s=>s.toLowerCase().replace(/[^a-z ]/g,"").trim();
+  const ok=norm(t)===norm(speakSent[0]);
+  out.innerHTML=`<p>سمعتك بتقول: <b class="en">${esc(t)}</b></p><p style="font-weight:700;color:${ok?"var(--ok)":"var(--gold)"}">${ok?"✅ مطابقة ممتازة للجملة!":"قارنها بالجملة النموذجية وحاول تاني 💪"}</p>`;if(ok)addXP(5,"نطق مطابق")};
+ r.onerror=()=>{out.innerHTML="<p>⚠️ لم يصلنا صوت واضح. حاول تاني في مكان هادئ.</p>"};r.start()}
+/* ===== الكتابة ===== */
+VIEWS.write=function(){
+ app.innerHTML=`<h2>✍️ أكاديمية الكتابة</h2>`+WRITING.map((w,i)=>`<div class="card">
+ <span class="badge" style="color:inherit">${w.level}</span><h3>${esc(w.prompt)}</h3>
+ <p class="muted">مثال يساعدك: <span class="en">${esc(w.hint)}</span></p>
+ <textarea id="wr${i}" class="en" rows="3" placeholder="Write in English..."></textarea>
+ <button class="btn" onclick="checkWriting(${i})">صحح لي ✓</button><div id="wrf${i}"></div></div>`).join("");
+};
+function checkWriting(i){const w=WRITING[i],t=($("#wr"+i).value||"").trim();const notes=[];
+ if(!t){$("#wrf"+i).innerHTML="<p>اكتب جملة الأول ✍️</p>";return}
+ if(!/^[A-Z]/.test(t))notes.push("ابدأ الجملة بحرف كبير (Capital letter).");
+ if(!/[.!?]$/.test(t))notes.push("اختم الجملة بنقطة أو علامة استفهام.");
+ if(/\bi\b/.test(t))notes.push("ضمير «أنا» دائمًا I بحرف كبير.");
+ for(const r of TUTOR_RULES)if(r.re.test(t))notes.push(r.fix);
+ const hasKey=w.keys.some(k=>t.toLowerCase().includes(k));
+ if(!hasKey)notes.push("حاول تستخدم التركيب المطلوب، مثل: "+w.hint);
+ const good=notes.length===0;if(good)addXP(8,"كتابة صحيحة");
+ $("#wrf"+i).innerHTML=`<p style="font-weight:700;color:${good?"var(--ok)":"var(--gold)"}">${good?"✅ ممتاز! كتابة صحيحة.":"ملاحظات للتحسين:"}</p>`+
+ (notes.length?`<ul>${notes.map(n=>`<li>${esc(n)}</li>`).join("")}</ul>`:"")}
+/* ===== المعلم (محلي صادق) ===== */
+VIEWS.tutor=function(){
+ if(!S.tutorLog.length)S.tutorLog=[{who:"tutor",text:"أهلًا بك في LINGUA PRO 🎓 أنا معلمك للتدريب اليومي. اسألني عن معنى كلمة، أو اكتب جملة إنجليزية وأصححها لك، أو اختر محادثة سفر/مقابلة عمل من الأزرار.\n\nملحوظة: أنا أعمل محليًا بقواعد وقاموس التطبيق. المعلم الذكي السحابي الكامل يحتاج خادمًا ومفتاح API خاصًا بك (شاشة الإعداد في «حسابي»)."}];
+ app.innerHTML=`<h2>🤖 المعلم</h2><div class="card">
+ <div class="row"><button class="ghost small" onclick="tutorScenario('travel')">✈️ محادثة سفر</button>
+ <button class="ghost small" onclick="tutorScenario('job')">💼 مقابلة عمل</button>
+ <button class="ghost small" onclick="tutorScenario('daily')">☕ محادثة يومية</button>
+ <button class="ghost small" onclick="S.tutorLog=[];save();VIEWS.tutor()">🗑️ محادثة جديدة</button></div>
+ <div class="chat" id="chat">${S.tutorLog.map(m=>`<div class="msg ${m.who}">${esc(m.text)}</div>`).join("")}</div>
+ <div class="row"><input id="tinput" style="flex:1" placeholder="اسأل بالعربية أو اكتب جملة إنجليزية للتصحيح..." onkeydown="if(event.key==='Enter')tutorSend()">
+ <button class="btn" onclick="tutorSend()">إرسال</button></div></div>`;
+ const c=$("#chat");c.scrollTop=c.scrollHeight;
+};
+function tutorPush(who,text){S.tutorLog.push({who,text});S.tutorLog=S.tutorLog.slice(-60);save();VIEWS.tutor()}
+function tutorScenario(kind){const sc={
+ travel:"✈️ محادثة سفر — أنا موظف المطار:\nHello! Where are you flying today?\n(رد بالإنجليزية، مثال: I am flying to New York.)",
+ job:"💼 مقابلة عمل:\nHello, please tell me about yourself.\n(رد بجملة بسيطة، مثال: My name is Mahmoud. I am a student.)",
+ daily:"☕ محادثة يومية:\nHi! How are you today?\n(رد: I am fine, thank you. And you?)"};
+ tutorPush("tutor",sc[kind])}
+function tutorSend(){const inp=$("#tinput"),t=inp.value.trim();if(!t)return;S.tutorLog.push({who:"me",text:t});save();
+ let reply="";
+ const wordMatch=ALLVOCAB.find(v=>t.toLowerCase().includes(v.w.toLowerCase()))||ALLVOCAB.find(v=>t.includes(v.ar));
+ if(/معنى|يعني|ترجم/.test(t)&&wordMatch)reply=`«${wordMatch.w}» معناها: ${wordMatch.ar} (تنطق: ${wordMatch.pron}). دوس 🔊 في قسم الكلمات لتسمعها.`;
+ else if(/قاعدة|grammar|am|is|are/.test(t)&&/قاعدة|grammar/.test(t))reply="أهم قاعدة للبداية: I am / he-she-it is / you-we-they are. مثال: I am happy. She is a teacher. They are friends. تفاصيل أكثر في «أكاديمية القواعد» 🧩";
+ else{const fixes=TUTOR_RULES.filter(r=>r.re.test(t)).map(r=>r.fix);
+  if(fixes.length)reply="تصحيحات لجملتك:\n• "+fixes.join("\n• ")+"\nحاول تكتبها تاني بالصواب 💪";
+  else if(/^[a-zA-Z]/.test(t)){reply="جملة جميلة! ✅ لم أجد فيها خطأ من الأخطاء الشائعة التي أفحصها محليًا.\nتابع: اكتب جملة تانية أو اسألني عن كلمة جديدة.";addXP(3,"محادثة مع المعلم")}
+  else if(wordMatch)reply=`«${wordMatch.w}» = ${wordMatch.ar} (${wordMatch.pron}). جرب تستخدمها في جملة واكتبها لي هنا.`;
+  else reply="سؤال جميل! أقدر أساعدك محليًا في: معاني كلمات الدروس، تصحيح جمل إنجليزية، وشرح قواعد الدروس. جرّب: «معنى كلمة friend» أو اكتب جملة إنجليزية."}
+ tutorPush("tutor",reply)}
+/* ===== الاختبارات ===== */
+VIEWS.tests=function(){
+ app.innerHTML=`<h2>📝 الاختبارات والتقييم</h2><div class="grid">
+ <div class="tile" onclick="startPlacement()"><div class="ic">🎯</div><h3>اختبار تحديد المستوى</h3><p>${PLACEMENT.length} أسئلة تحدد تبدأ منين</p></div>
+ <div class="tile" onclick="startLevelTest('Pre-A1')"><div class="ic">🌱</div><h3>اختبار Pre-A1</h3><p>كلمات وقواعد واستماع من دروس المستوى</p></div>
+ <div class="tile" onclick="startLevelTest('A1')"><div class="ic">🌿</div><h3>اختبار A1</h3><p>كلمات وقواعد واستماع من دروس المستوى</p></div></div>
+ <div id="testbox"></div>`;
+};
+let test=null;
+function runTest(title,qs,onDone){test={title,qs,i:0,score:0,onDone};renderTestQ()}
+function renderTestQ(){const box=$("#testbox");const q=test.qs[test.i];
+ if(!q){const pct=Math.round(test.score/test.qs.length*100);
+  box.innerHTML=`<div class="card" style="text-align:center"><h3>${esc(test.title)} — النتيجة</h3>
+  <div class="stat"><b>${pct}%</b>${test.score} من ${test.qs.length}</div><div id="testmsg"></div></div>`;
+  test.onDone(pct);return}
+ box.innerHTML=`<div class="card"><p class="muted">سؤال ${test.i+1} من ${test.qs.length}</p>
+ <div class="bar"><i style="width:${test.i/test.qs.length*100}%"></i></div><h3>${esc(q.q)}</h3>
+ ${q.say?`<button class="ghost small" onclick="speak(\`${esc(q.say)}\`)">🔊 اسمع</button>`:""}
+ ${q.opts.map(o=>`<button class="opt" onclick="answerTest(this,'${esc(o).replace(/'/g,"\\'")}')">${esc(o)}</button>`).join("")}
+ <div id="tfeed"></div></div>`;box.scrollIntoView({behavior:"smooth"})}
+function answerTest(btn,val){const q=test.qs[test.i];const ok=val===String(q.a);
+ document.querySelectorAll("#testbox .opt").forEach(o=>o.disabled=true);btn.classList.add(ok?"right":"wrong");
+ if(ok)test.score++;
+ $("#tfeed").innerHTML=`<p style="font-weight:700;color:${ok?"var(--ok)":"var(--bad)"}">${ok?"✅ صحيح":"❌ الصحيحة: "+esc(q.a)}</p>
+ <button class="btn" onclick="test.i++;renderTestQ()">${test.i+1>=test.qs.length?"النتيجة 🏁":"التالي ◀"}</button>`}
+function startPlacement(){runTest("تحديد المستوى",PLACEMENT.map(p=>({q:p.q,opts:p.opts,a:p.opts[p.a]})),pct=>{
+ const lv=pct>=75?"A1":"Pre-A1";S.level=lv;save();
+ $("#testmsg").innerHTML=`<p>مستواك المقترح: <b>${lv}</b>. ${lv==="A1"?"تقدر تبدأ من A1، ومراجعة Pre-A1 هتثبت أساسك.":"ابدأ من Pre-A1 وهنمشي خطوة بخطوة من الصفر."}</p>
+ <button class="btn" onclick="go('lessons')">ابدأ الدروس 📚</button>`;addXP(10,"اختبار تحديد مستوى")})}
+function startLevelTest(lv){const ls=levelLessons(lv);const qs=[];
+ ls.forEach(L=>{const v=shuffle(L.vocab)[0];const wrong=shuffle(ALLVOCAB.filter(x=>x.ar!==v[1])).slice(0,3).map(x=>x.ar);
+  qs.push({q:`معنى «${v[0]}»؟`,opts:shuffle([v[1],...wrong]),a:v[1],say:v[0]})});
+ runTest("اختبار "+lv,shuffle(qs),pct=>{addXP(pct>=70?25:10,"اختبار "+lv);
+  $("#testmsg").innerHTML=`<p>${pct>=70?"🎉 مستوى قوي! أكمل كل دروس "+lv+" لتحصل على شهادة الإتمام.":"راجع دروس "+lv+" وكلماتها بالبطاقات، ثم أعد الاختبار 💪"}</p>
+  <button class="btn" onclick="go('lessons')">راجع الدروس</button>`})}
+/* ===== لوحة التقدم والشهادات ===== */
+VIEWS.dash=function(){const mins=Math.round(S.studySec/60);
+ app.innerHTML=`<h2>📊 لوحة تقدمي</h2><div class="grid">
+ ${[[S.xp,"نقطة XP ⭐"],[S.streak,"يوم سلسلة 🔥"],[doneCount()+"/"+LESSONS.length,"دروس مكتملة 📚"],[mins,"دقيقة دراسة ⏱️"],[Object.keys(S.favs).length,"كلمة مفضلة ❤️"],[Object.keys(S.srs).length,"كلمة في المراجعة 🃏"]].map(s=>`<div class="card stat"><b>${s[0]}</b>${s[1]}</div>`).join("")}</div>
+ <div class="card"><h3>🎯 هدفك اليومي: ${S.goalMin} دقائق</h3>
+ <div class="row"><button class="ghost small" onclick="S.goalMin=5;save();VIEWS.dash()">5 دقائق</button>
+ <button class="ghost small" onclick="S.goalMin=10;save();VIEWS.dash()">10 دقائق</button>
+ <button class="ghost small" onclick="S.goalMin=20;save();VIEWS.dash()">20 دقيقة</button>
+ <button class="ghost small" onclick="S.goalMin=30;save();VIEWS.dash()">30 دقيقة</button></div>
+ <p class="muted">المستوى الحالي: <b>${esc(S.level)}</b> • الدرس التالي المقترح: ${esc(nextLesson().title)}</p>
+ <button class="btn" onclick="openLesson('${nextLesson().id}')">▶ أكمل التعلم</button></div>
+ <div class="card"><h3>🏅 شاراتي</h3>${Object.keys(S.badges).length?Object.keys(S.badges).map(b=>`<span class="badge" style="color:inherit;margin:3px">${esc(b)}</span>`).join(""):'<p class="muted">أكمل أول درس لتحصل على أول شارة 🎉</p>'}</div>
+ <div class="card"><h3>🏆 شهادات الإتمام</h3><div id="certs">
+ ${S.certs.length?S.certs.map((c,i)=>`<div class="cert" style="margin:12px 0"><div style="font-size:44px">🎓</div>
+ <div class="en" style="letter-spacing:3px;color:#b8912a;font-weight:700">LINGUA PRO</div>
+ <h3>شهادة إتمام مستوى ${esc(c.level)}</h3><p>تشهد المنصة أن <b>${esc(c.name)}</b> أكمل جميع دروس مستوى ${esc(c.level)} بتاريخ ${esc(c.date)}.</p>
+ <p class="muted">رقم الشهادة: <span class="en">${esc(c.id)}</span><br>شهادة إتمام من المنصة، وليست مؤهلًا معتمدًا رسميًا.</p>
+ <div class="row" style="justify-content:center"><button class="ghost small" onclick="shareCert(${i})">📤 مشاركة</button>
+ <button class="ghost small" onclick="window.print()">🖨️ طباعة / حفظ PDF</button></div></div>`).join("")
+ :'<p class="muted">أكمل كل دروس Pre-A1 أو A1 وستظهر شهادتك هنا برقم تحقق خاص.</p>'}</div></div>
+ <div class="card"><h3>📈 نتائج الدروس</h3>${LESSONS.map(L=>`<div class="lesson" onclick="openLesson('${L.id}')"><div class="num">${S.done[L.id]?"✓":L.icon}</div>
+ <div style="flex:1"><b>${esc(L.title)}</b><div class="bar"><i style="width:${S.scores[L.id]||0}%"></i></div></div><b>${S.scores[L.id]!=null?S.scores[L.id]+"%":"—"}</b></div>`).join("")}</div>`;
+};
+function shareCert(i){const c=S.certs[i];const text=`🎓 حصلت على شهادة إتمام مستوى ${c.level} من LINGUA PRO! رقم الشهادة: ${c.id} — من الصفر إلى الطلاقة، خطوة بخطوة.`;
+ if(window.Android&&Android.shareText)Android.shareText(text);
+ else if(navigator.share)navigator.share({text});else{navigator.clipboard?.writeText(text);toast("اتنسخ نص الشهادة، الصقه في أي مكان 📋")}}
+/* ===== الحساب والإعدادات ===== */
+VIEWS.profile=function(){const p=S.profile||{name:"",email:""};
+ app.innerHTML=`<h2>👤 حسابي وإعداداتي</h2>
+ <div class="card"><h3>حساب محلي على هذا الجهاز</h3>
+ <p class="muted">حسابك الحالي محلي: تقدمك محفوظ على جهازك ويعمل بدون إنترنت. المزامنة السحابية وتسجيل الدخول بجوجل تحتاج ربط Supabase بحسابك (قسم الإعداد بالأسفل).</p>
+ <label>الاسم (يظهر على الشهادة)</label><input id="pname" value="${esc(p.name)}" placeholder="اسمك">
+ <label>البريد الإلكتروني</label><input id="pemail" class="en" value="${esc(p.email)}" placeholder="you@example.com">
+ <button class="btn" onclick="saveProfile()">حفظ 💾</button></div>
+ <div class="card"><h3>🎨 المظهر</h3><div class="row">
+ ${[["light","☀️ فاتح"],["dark","🌙 داكن"],["system","📱 حسب الجهاز"]].map(t=>`<button class="${S.theme===t[0]?"btn":"ghost"} small" onclick="S.theme='${t[0]}';save();applyTheme();VIEWS.profile()">${t[1]}</button>`).join("")}</div>
+ <h3>🔄 تحديث التطبيق</h3><p class="muted">الإصدار الحالي: ${VERSION_NAME}</p>
+ <button class="ghost" onclick="checkUpdate(true)">التحقق من وجود تحديث</button>
+ <h3>💾 نسخة تقدمك</h3><div class="row">
+ <button class="ghost small" onclick="exportProgress()">📤 تصدير التقدم</button>
+ <label class="ghost small" style="cursor:pointer">📥 استيراد التقدم<input type="file" accept=".json" style="display:none" onchange="importProgress(this)"></label>
+ <button class="ghost small" onclick="if(confirm('متأكد؟ سيتم حذف كل تقدمك على هذا الجهاز.')){localStorage.removeItem('linguapro');location.reload()}">🗑️ تصفير التقدم</button></div></div>
+ <div class="card"><h3>☁️ إعداد الخدمات السحابية (تحتاج حساباتك)</h3>
+ <p class="muted">هذه المزايا مصممة في بنية المشروع لكنها غير مفعلة حتى تربط حساباتك بنفسك — لن نعرض أزرارًا وهمية:</p>
+ <ul>
+ <li><b>Supabase</b> (حسابات ومزامنة وقاعدة بيانات): أنشئ مشروعًا على supabase.com وضع الرابط والمفتاح العام في إعدادات الخادم.</li>
+ <li><b>المعلم الذكي السحابي</b>: يحتاج خادمًا وسيطًا ومفتاح API يبقى على الخادم فقط، لا داخل التطبيق أبدًا.</li>
+ <li><b>Premium والمدفوعات</b>: تحتاج حساب Google Play للمطور وPlay Billing بعد اكتمال تجربة التعلم.</li>
+ <li><b>إضافة كروم ولوحة الإدارة</b>: مشروعان منفصلان يتصلان بنفس الحساب السحابي بعد ربط Supabase.</li></ul>
+ <p class="muted">كل ما عدا ذلك — الدروس والكلمات والتمارين والتقدم والشهادات — يعمل الآن بالكامل على جهازك.</p></div>`;
+};
+function saveProfile(){S.profile={name:$("#pname").value.trim(),email:$("#pemail").value.trim()};save();toast("اتحفظ حسابك المحلي ✅")}
+function exportProgress(){const text=JSON.stringify(S,null,2);
+ if(window.Android&&Android.saveText)Android.saveText("lingua-pro-progress.json",text);
+ else{const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([text],{type:"application/json"}));a.download="lingua-pro-progress.json";a.click()}}
+function importProgress(input){const f=input.files[0];if(!f)return;const r=new FileReader();
+ r.onload=()=>{try{const data=JSON.parse(r.result);if(!data||typeof data.xp!=="number")throw 0;S=data;save();applyTheme();toast("تم استيراد تقدمك ✅");go("dash")}catch(e){toast("ملف غير صالح ⚠️")}};r.readAsText(f)}
+/* ===== البداية والترحيب ===== */
+function onboarding(){app.innerHTML=heroHTML()+`<div class="card"><h2>أهلًا بك! خلينا نجهز رحلتك 🎓</h2>
+ <label>اسمك</label><input id="oname" placeholder="اسمك">
+ <label>هدفك من تعلم الإنجليزية</label><select id="ogoal"><option>السفر والثقة في الكلام</option><option>العمل والترقية</option><option>الدراسة</option><option>الحياة اليومية</option></select>
+ <label>وقت التعلم اليومي</label><select id="otime"><option value="5">5 دقائق</option><option value="10" selected>10 دقائق</option><option value="20">20 دقيقة</option><option value="30">30 دقيقة</option></select>
+ <label>خبرتك الحالية</label><select id="oexp"><option value="zero">أبدأ من الصفر تمامًا</option><option value="some">أعرف كلمات بسيطة</option><option value="mid">أفهم جملًا وأريد التطور</option></select>
+ <label>أسلوب التعلم المفضل</label><select id="ostyle"><option>استماع وتكرار</option><option>قراءة وكتابة</option><option>محادثة وتفاعل</option><option>كل شيء معًا</option></select>
+ <div class="row" style="margin-top:12px"><button class="btn" onclick="finishOnboarding(true)">🎯 اختبار تحديد مستوى</button>
+ <button class="ghost" onclick="finishOnboarding(false)">🌱 ابدأ من الصفر (Pre-A1)</button></div></div>`}
+function finishOnboarding(withTest){S.profile={name:$("#oname").value.trim()||"طالب LINGUA PRO",email:"",goal:$("#ogoal").value,style:$("#ostyle").value};
+ S.goalMin=+$("#otime").value;S.level=$("#oexp").value==="zero"?"Pre-A1":S.level;S.onboarded=true;save();
+ if(withTest&&$("#oexp").value!=="zero"){go("tests");startPlacement()}else{go("home");toast("يلا نبدأ رحلتك من الصفر 🌱")}}
+/* ===== التحديثات ===== */
+async function checkUpdate(manual){try{const r=await fetch(UPDATE_URL+"?t="+Date.now(),{cache:"no-store"});
+  if(!r.ok)throw 0;const v=await r.json();
+  if(v.versionCode>VERSION_CODE){const m=document.createElement("div");m.className="modal";
+   m.innerHTML=`<div class="box"><div style="font-size:44px">🎓</div><h3>في تحديث جديد لـ LINGUA PRO!</h3>
+   <p class="muted">الإصدار ${esc(v.versionName||"")} — ${esc(v.notes||"")}</p>
+   <div class="row" style="justify-content:center"><button class="btn" onclick="openExternal('${esc(v.apkUrl||"")}')">حدّث الآن ⬇️</button>
+   <button class="ghost" onclick="this.closest('.modal').remove()">لاحقًا</button></div>
+   <p class="muted" style="font-size:12px">بعد التحميل دوس «تثبيت» — أندرويد بيطلب تأكيدك دائمًا خارج المتجر.</p></div>`;
+   document.body.appendChild(m)}
+  else if(manual)toast("أنت على أحدث إصدار ✅")}
+ catch(e){if(manual)toast("تعذر التحقق الآن — تأكد من الإنترنت وحاول تاني")}}
+function openExternal(url){if(window.Android&&Android.openUrl)Android.openUrl(url);else window.open(url,"_blank")}
+applyTheme();renderNav();
+if(!S.onboarded)onboarding();else VIEWS.home();
+setTimeout(()=>checkUpdate(false),1500);
+</script>
+</body>
+</html>
